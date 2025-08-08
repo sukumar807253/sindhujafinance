@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Personal Loan Application Form</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+  <div class="container">
+    <img src="logo(1)2.png" class="logo" alt="Sindhuja Small Finance Logo">
+    <h2>Personal Loan Application Form</h2>
+
+    <hr>
+
+    <form id="loanApplicationForm">
+      <div class="Photo">
+        <div>
+          <label for=""> Form Id:
+            <input type="text" id="formId" name="formId" readonly>
+          </label>
+          <div class="date">
+            <label>Date:</label>
+            <input i type="date" id="formDate" name="formDate" readonly>
+          </div>
+        </div>
+        <div class="move">
+          <label>Photo:</label>
+          <input id="photo1" type="file" name="Application" accept=".pdf,.jpg,.jpeg" required>
+        </div>
+      </div>
+      <br>
+      <hr>
+
+
+
+      <!-- Section 1: Personal Details -->
+      <div class="section">
+        <h3> Personal Details</h3>
+        <label>Full Name</label>
+        <input type="text" name="fullname" required placeholder="First name">
+        <input type="text" name="fullname" required placeholder="last name">
+
+        <label>Date of Birth (PAN)</label>
+        <input type="date" name="dob" required>
+
+        <label>Gender</label>
+        <select name="gender" required>
+          <option value="">-- Select --</option>
+          <option>Male</option>
+          <option>Female</option>
+          <option>Other</option>
+        </select>
+
+        <label>Marital Status</label>
+        <select name="marital" required>
+          <option value="">-- Select --</option>
+          <option>Single</option>
+          <option>Married</option>
+          <option>Divorced</option>
+          <option>Widowed</option>
+        </select>
+
+        <label>Religion</label>
+        <select name="religion" required>
+          <option value="">Select Religion</option>
+          <option value="Hindu">Hindu</option>
+          <option value="Muslim">Muslim</option>
+          <option value="Christian">Christian</option>
+          <option value="Sikh">Sikh</option>
+          <option value="Buddhist">Buddhist</option>
+          <option value="Jain">Jain</option>
+          <option value="Other">Other</option>
+        </select>
+
+      </div>
+      <!-- nominee Details -->
+      <div class="section">
+        <h3> Nominee Details</h3>
+        <label>Full Name</label>
+        <input type="text" name="fullname" required placeholder="First name">
+        <input type="text" name="fullname" required placeholder="last name">
+
+        <label>Date of Birth</label>
+        <input type="date" name="dob" required>
+
+        <label>Gender</label>
+        <select name="gender" required>
+          <option value="">-- Select --</option>
+          <option>Male</option>
+          <option>Female</option>
+          <option>Other</option>
+        </select>
+
+        <label>Marital Status</label>
+        <select name="marital" required>
+          <option value="">-- Select --</option>
+          <option>Single</option>
+          <option>Married</option>
+          <option>Divorced</option>
+          <option>Widowed</option>
+        </select>
+        <label>Mobile Number</label>
+        <input type="tel" name="mobile" pattern="[0-9]{10}" maxlength="10" required>
+      </div>
+
+
+      <!-- Section 2: Contact Details -->
+      <div class="section">
+        <h3> Contact Details</h3>
+        <label>Mobile Number</label>
+        <input type="tel" name="mobile" pattern="[0-9]{10}" maxlength="10" required>
+
+        <label>Email Address</label>
+        <input type="email" name="email" >
+
+        <label>Current Address</label>
+        <textarea name="address" rows="3" required></textarea>
+
+        <label>Village</label>
+        <input type="text" name="Village" required>
+
+        <label>District</label>
+        <input type="text" name="District" required>
+
+        <label>State</label>
+        <input type="text" name="state" required>
+
+        <label>Pincode</label>
+        <input type="text" name="pincode" pattern="[0-9]{6}" maxlength="6" required>
+      </div>
+
+      <!-- Section 3: Loan Details -->
+      <div class="section">
+        <h3> Loan Details</h3>
+        <label>Loan Amount (₹)</label>
+        <input type="number" name="loanAmount" min="1000" required>
+
+        <label>Loan Purpose</label>
+        <select name="purpose" required>
+          <option value="">-- Select Purpose --</option>
+          <option>Personal</option>
+          <option>Medical</option>
+          <option>Education</option>
+          <option>Business</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+      <!-- Section 4: Employment & Income -->
+      <div class="section">
+        <h3> Employment & Income</h3>
+        <label>Occupation</label>
+        <select name="occupation" required>
+          <option value="">-- Select --</option>
+          <option>Salaried</option>
+          <option>Self-Employed</option>
+          <option>Student</option>
+          <option>Retired</option>
+          <option>Other</option>
+        </select>
+
+        <label>Monthly Income (₹)</label>
+        <input type="number" name="income" min="0" required>
+
+        <label>Employer / Business Name</label>
+        <input type="text" name="employer">
+      </div>
+      <!-- Nominee -->
+      <div class="section">
+        <h3>Naminee Employment & Income</h3>
+        <label>Occupation</label>
+        <select name="occupation" required>
+          <option value="">-- Select --</option>
+          <option>Salaried</option>
+          <option>Self-Employed</option>
+          <option>Student</option>
+          <option>Retired</option>
+          <option>Other</option>
+        </select>
+
+        <label>Monthly Income (₹)</label>
+        <input type="number" name="income" min="0" required>
+
+        <label>Employer / Business Name</label>
+        <input type="text" name="employer">
+      </div>
+
+      <!-- Section 5: Document Upload -->
+      <div class="section">
+        <h3> Document Upload</h3>
+        <hr>
+        <label>Person aadharcard (PDF/JPG)</label>
+       <div class="space">
+        <label id="sumall">front</label>
+        <input type="file" name="Person aadharcard frent" accept=".pdf,.jpg,.jpeg" required>
+        <label id="sumall">Back</label>
+        <input type="file" name="Person aadharcard back" accept=".pdf,.jpg,.jpeg" required><br>
+        </div>
+
+        <label>Pan card (PDF/JPG)</label>
+        <input type="file" name="pan card" accept=".pdf,.jpg,.jpeg" required><br>
+
+        <label>Pass book (PDF/JPG)</label>
+        <input type="file" name="pass book" accept=".pdf,.jpg,.jpeg" required><br>
+
+        <label>Nominee aadharcard(PDF/JPG)</label>
+        <div class="space">
+        <label id="sumall">front</label>
+        <input type="file" name="Person aadharcard frent" accept=".pdf,.jpg,.jpeg" required>
+        <label id="sumall">Back</label>
+        <input type="file" name="Person aadharcard back" accept=".pdf,.jpg,.jpeg" required><br>
+        </div>
+
+        <label>Application form</label>
+        <input type="file" name="Application" accept=".pdf,.jpg,.jpeg" required><br>
+
+        <label>Applicant sing</label>
+        <input type="file" name="Application" accept=".pdf,.jpg,.jpeg" required><br>
+
+      </div>
+      <div class="section">
+        <h3>Account Details</h3>
+        <label>Bank Name</label>
+        <input type="text" name="bankName" required>
+
+        <label>Branch Name</label>
+        <input type="text" name="branchName" required>
+
+        <label>Account Number</label>
+        <input type="text" name="accountNumber" required>
+
+        <label>IFSC Code</label>
+        <input type="text" name="ifscCode" required>
+      </div>
+
+
+      <!-- Section 6: Declaration -->
+      <div class="section">
+        <h3> Declaration</h3>
+        <label>
+
+          <input class="chekbox" type="checkbox" name="declaration" required>
+          I hereby declare that the information provided is true and correct to the best of my knowledge.
+        </label>
+      </div>
+
+      <button type="submit">Submit Application</button>
+
+    </form>
+  </div>
+
+  <script src="script.js">
+
+  </script>
+
+</body>
+
+</html>
